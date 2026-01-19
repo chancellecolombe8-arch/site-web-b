@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colombe Senteur NCN Fragrance</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="logo.svg" alt="Logo Colombe Senteur NCN Fragrance" style="height: 50px; float: left; margin-right: 1rem;">
+        <h1>Bienvenue chez Colombe Senteur NCN Fragrance</h1>
+        <nav>
+            <ul>
+                <li><a href="#produits">Produits</a></li>
+                <li><a href="#panier">Panier</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="produits">
+            <h2>Nos Parfums</h2>
+            <div class="produits-grid">
+                <div class="produit">
+                    <img src="https://via.placeholder.com/200x200?text=AVIATOR" alt="AVIATOR">
+                    <h3>AVIATOR</h3>
+                    <p>Prix: 8 000 FCFA</p>
+                    <button onclick="ajouterAuPanier('AVIATOR', 8000)">Ajouter au panier</button>
+                </div>
+                <div class="produit">
+                    <img src="https://via.placeholder.com/200x200?text=pura+vida" alt="pura vida">
+                    <h3>pura vida</h3>
+                    <p>Prix: 10 000 FCFA</p>
+                    <button onclick="ajouterAuPanier('pura vida', 10000)">Ajouter au panier</button>
+                </div>
+                <div class="produit">
+                    <img src="https://via.placeholder.com/200x200?text=olympia" alt="olympia">
+                    <h3>olympia</h3>
+                    <p>Prix: 70 000 FCFA</p>
+                    <button onclick="ajouterAuPanier('olympia', 70000)">Ajouter au panier</button>
+                </div>
+            </div>
+        </section>
+        <section id="panier">
+            <h2>Votre Panier</h2>
+            <ul id="liste-panier"></ul>
+            <p>Total: <span id="total">0</span> CFA</p>
+            <button onclick="viderPanier()">Vider le panier</button>
+            <h3>Moyens de Paiement Mobile</h3>
+            <p>Choisissez votre opérateur :</p>
+            <button onclick="payer('Orange Money')">Payer avec Orange Money</button>
+            <button onclick="payer('MTN Mobile Money')">Payer avec MTN Mobile Money</button>
+            <button onclick="payer('Moov Money')">Payer avec Moov Money</button>
+            <button onclick="payer('Wave')">Payer avec Wave</button>
+            <p id="details-paiement" style="display: none;">Envoyez le montant à : +225 XX XX XX XX</p>
+        </section>
+    </main>
+    <footer>
+        <p>Contact: +225 07 00 66 72 19 | email@example.com</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
